@@ -7,7 +7,32 @@
     <language>pt-br</language>
     <generator>CGU RSS 4.0-api</generator>
     <atom:link href="https://angbrl.github.io/cgu-feed/cgu_manuais.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 30 Nov 2026 12:00:00 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 12:00:00 -0300</lastBuildDate>
+    <item>
+      <title>MANUAL CGU ‒ AVALIAÇÃO E MELHORIA DOS SERVIÇOS PÚBLICOS: GUIA PARA ATUAÇÃO DAS OUVIDORIAS BASEADA NOS REGISTROS DOS USUÁRIOS NAS PLATAFORMAS DE PARTICIPAÇÃO (2026)</title>
+      <link>https://basedeconhecimento.cgu.gov.br/handle/1/23565</link>
+      <guid isPermaLink="true">https://basedeconhecimento.cgu.gov.br/handle/1/23565</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O presente Guia destina-se às unidades setoriais do Sistema de Ouvidoria do Poder Executivo Federal – SisOuv e tem como objetivo apoiá-las no exercício de suas atribuições legais relacionadas à avaliação e à melhoria contínua dos serviços públicos, propondo que utilizem como subsídio para tais atividades os registros realizados pelos usuários nas plataformas de participação e de interação com os órgãos e entidades da administração pública.</description>
+      <content:encoded>&lt;h1&gt;MANUAL CGU ‒ AVALIAÇÃO E MELHORIA DOS SERVIÇOS PÚBLICOS: GUIA PARA ATUAÇÃO DAS OUVIDORIAS BASEADA NOS REGISTROS DOS USUÁRIOS NAS PLATAFORMAS DE PARTICIPAÇÃO (2026)&lt;/h1&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Órgão:&lt;/strong&gt; Controladoria-Geral da União / Gabinete do Ministro&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Tipo:&lt;/strong&gt; Manual&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Área temática:&lt;/strong&gt; Ouvidoria&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Assunto:&lt;/strong&gt; Ouvidoria&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Data do documento:&lt;/strong&gt; 02/12/2026&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Data de publicação:&lt;/strong&gt; 03/12/2026&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Local de publicação:&lt;/strong&gt; CGU ‒ Base de Conhecimento&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Resumo&lt;/h2&gt;
+&lt;p&gt;O presente Guia destina-se às unidades setoriais do Sistema de Ouvidoria do Poder Executivo Federal – SisOuv e tem como objetivo apoiá-las no exercício de suas atribuições legais relacionadas à avaliação e à melhoria contínua dos serviços públicos, propondo que utilizem como subsídio para tais atividades os registros realizados pelos usuários nas plataformas de participação e de interação com os órgãos e entidades da administração pública.&lt;/p&gt;</content:encoded>
+      <category domain="origem">CGU — Manuais</category>
+      <category>Controladoria-Geral da União</category>
+      <category>CGU | Base de Conhecimento | Manuais</category>
+      <category>Manual</category>
+      <category>Gabinete do Ministro</category>
+      <category>Ouvidoria</category>
+    </item>
     <item>
       <title>MANUAL CGU ‒ ROTEIRO TÉCNICO DE APURAÇÃO CORRECIONAL</title>
       <link>https://basedeconhecimento.cgu.gov.br/handle/1/23537</link>
@@ -2537,35 +2562,6 @@
 &lt;p&gt;Este guia rápido visa apresentar ao usuário administrador do sistema como é realizada a criação de política em comunidades ou coleções da Base de Conhecimento da CGU com o objetivo de liberar o acesso para submissão nas coleções existentes.&lt;/p&gt;
 &lt;h2&gt;Informações adicionais&lt;/h2&gt;
 &lt;p&gt;Clique no link indicado em &amp;quot;Publicações Relacionadas&amp;quot; para acessar outros materiais de apoio sobre a Base de Conhecimento&lt;/p&gt;</content:encoded>
-      <category domain="origem">CGU — Manuais</category>
-      <category>Controladoria-Geral da União</category>
-      <category>CGU | Base de Conhecimento | Manuais</category>
-      <category>Guia Rápido</category>
-      <category>Secretaria-Executiva</category>
-      <category>Diretoria de Tecnologia da Informação</category>
-      <category>Governança Interna</category>
-      <category>ASSUNTO / Governança Interna / Gestão do conhecimento</category>
-    </item>
-    <item>
-      <title>MANUAL CGU ‒ GUIA RÁPIDO: RESTRIÇÕES DE COLEÇÕES DA BASE DE CONHECIMENTO</title>
-      <link>https://basedeconhecimento.cgu.gov.br/handle/1/11282</link>
-      <guid isPermaLink="true">https://basedeconhecimento.cgu.gov.br/handle/1/11282</guid>
-      <pubDate>Tue, 02 Feb 2021 12:00:00 -0300</pubDate>
-      <description>Este guia rápido visa apresentar ao usuário, administrador do sistema, como se realiza a restrição de acesso a uma coleção e também de seus itens no Dspace da Base de Conhecimento da CGU.</description>
-      <content:encoded>&lt;h1&gt;MANUAL CGU ‒ GUIA RÁPIDO: RESTRIÇÕES DE COLEÇÕES DA BASE DE CONHECIMENTO&lt;/h1&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Órgão:&lt;/strong&gt; Controladoria-Geral da União / Secretaria-Executiva / Diretoria de Tecnologia da Informação&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Tipo:&lt;/strong&gt; Guia Rápido&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Área temática:&lt;/strong&gt; Governança Interna&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Assunto:&lt;/strong&gt; ASSUNTO / Governança Interna / Gestão do conhecimento&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Data do documento:&lt;/strong&gt; 31/01/2021&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Data de publicação:&lt;/strong&gt; 02/02/2021&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Local de publicação:&lt;/strong&gt; CGU ‒ Base de Conhecimento&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Resumo&lt;/h2&gt;
-&lt;p&gt;Este guia rápido visa apresentar ao usuário, administrador do sistema, como se realiza a restrição de acesso a uma coleção e também de seus itens no Dspace da Base de Conhecimento da CGU.&lt;/p&gt;
-&lt;h2&gt;Informações adicionais&lt;/h2&gt;
-&lt;p&gt;Ao clicar no link disponibilizado no campo &amp;quot;publicações relacionadas&amp;quot;, o usuário terá acesso sobre informativo de buscas, manual e passo a passos relacionados à Base de Conhecimento da CGU&lt;/p&gt;</content:encoded>
       <category domain="origem">CGU — Manuais</category>
       <category>Controladoria-Geral da União</category>
       <category>CGU | Base de Conhecimento | Manuais</category>
